@@ -163,7 +163,7 @@ export default function Home() {
       category: "Web Development",
       description: "Comprehensive table booking and customer relationship management system for cafes and restaurants, featuring real-time reservations and customer analytics",
       imageUrl: "/crm.png",
-      projectUrl: "https://github.com/bharath200578/cafe"
+      projectUrl: "https://crm-cafe.netlify.app/"
     }
   ];
 
