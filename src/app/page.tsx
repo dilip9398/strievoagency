@@ -134,35 +134,35 @@ export default function Home() {
       title: "Anchor Gym",
       category: "Web Development",
       description: "Modern fitness website with state-of-the-art design and user experience for Anchor Strength gym",
-      imageUrl: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=600&fit=crop&crop=center",
+      imageUrl: "/anchor.png",
       projectUrl: "https://dilip9398.github.io/anchorstrenght/"
     },
     {
-      title: "Cosmetics Store",
+      title: "E-commerce Store",
       category: "E-commerce",
-      description: "Elegant cosmetics website featuring modern design and seamless shopping experience for beauty products",
-      imageUrl: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&h=600&fit=crop&crop=center",
+      description: "Elegant e-commerce website featuring modern design and seamless shopping experience for online retail",
+      imageUrl: "/e-commerce.png",
       projectUrl: "https://bharath200578.github.io/cosmotics/cosmetics/"
     },
     {
       title: "Hickey Café",
       category: "Brand Identity",
       description: "Sophisticated brand identity design for Hickey Café featuring elegant visual elements and cohesive brand experience",
-      imageUrl: "https://images.unsplash.com/photo-1554118811-0e4296a77c2a?w=800&h=600&fit=crop&crop=center",
+      imageUrl: "/hickey.png",
       projectUrl: "https://bharath200578.github.io/cafe/Elegant-Caf%C3%A9-Design-Page.html"
     },
     {
       title: "Cozy Corner Cafe",
       category: "Brand Identity",
       description: "Warm and inviting brand identity design for Cozy Corner Cafe, creating a welcoming atmosphere with charming visual elements",
-      imageUrl: "https://images.unsplash.com/photo-1554118811-0e4296a77c2a?w=800&h=600&fit=crop&crop=center",
+      imageUrl: "/cozy.png",
       projectUrl: "https://cozycornercafefirstlook.netlify.app/"
     },
     {
       title: "Book the Table & CRM",
       category: "Web Development",
       description: "Comprehensive table booking and customer relationship management system for cafes and restaurants, featuring real-time reservations and customer analytics",
-      imageUrl: "https://images.unsplash.com/photo-1554118811-0e4296a77c2a?w=800&h=600&fit=crop&crop=center",
+      imageUrl: "/crm.png",
       projectUrl: "https://github.com/bharath200578/cafe"
     }
   ];
