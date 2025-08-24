@@ -1,0 +1,40 @@
+# Robots.txt for Strievo Agency
+# Website: https://strievoagency.com
+
+User-agent: *
+Allow: /
+Allow: /images/
+Allow: /fonts/
+
+# Sitemap location
+Sitemap: https://strievoagency.com/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
+# Block common bot paths
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+
+# Allow specific search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Block unwanted bots
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
